@@ -1,0 +1,60 @@
+<html>
+    <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+</head>
+    <body>
+        <h1 align="center">Student regfistration form</h1>
+        <hr><br>
+        <form method="post" action="submit.html" align="center">
+            <div>
+                <label for ="full name">full name:</label>
+                <input type="text" name="full name" placeholder="enter your name" required>
+            </div>
+            <br>
+            <div>
+                <label for="email">Email id:</label>
+                <input type="email" name="email" placeholder="enter your email" required>
+            </div>
+            <br>
+            <div>
+                <label for="password">password:</label>
+                <input type="password" name="password" placeholder="enter your password" required>
+            </div>
+            <br>
+            <div>
+                <label for="gender">gender:</label>
+                <input type="radio" name="gender" value="male" required>Thakur
+                <input type="radio" name="gender" value="female" required>Thakurain
+                <input type="radio" name="gender" value="other" required>other
+            </div>
+            <br>
+            <div>
+                <label for="course">course:</label>
+                <select name="course" id="course" required>
+                    <option value="course">select a course</option>
+                    <option value="btech">B.Tech</option>
+                    <option value="bca">B.CA</option>
+                    <option value="bba">B.B.A</option>
+                    <option value="bcom">B.com</option>
+                    <option value="mca">M.</option>
+                </select>
+            </div>
+            <br>
+            <div>
+                <label for="contact no">contact no:</label>
+                <input type="tel" name="contact no" placeholder="enter your contact number" required>
+            </div>
+            <br>
+            <div>
+                <label for="address">address:</label>
+                <textarea name="address" placeholder="enter your address" required></textarea>
+            </div>
+            <br>
+            <div>
+                <button type="submit">Register</button>
+            </div>
+        </form>
+    </body>
+</html>

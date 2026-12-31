@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5eb;
+}
+
+.container {
+    width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-top: 3px solid #b34b3d;
+}
+
+h2 {
+    text-align: center;
+    color: #b34b3d;
+}
+
+fieldset {
+    background-color: white;
+    border: 1px solid #d5dacb;
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+legend {
+    color: #b34b3d;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-spacing: 10px;
+    table-layout: fixed;
+}
+
+td {
+    vertical-align: top;
+}
+
+label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #333;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    background-color: white;
+    border: 1px solid #829080;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 4px;
+}
+
+/* Sahi input par green */
+
+input[placeholder]:not(:placeholder-shown):valid,
+input[type="date"]:valid,
+select:valid {
+    border: 1px solid green;
+    background-color: #e8f5e9;
+    outline-color: green;
+}
+
+/* Galat input par red */
+
+input[placeholder]:focus:invalid,
+input[placeholder]:not(:placeholder-shown):invalid {
+    border: 1px solid red;
+    background-color: #ffebee;
+    outline-color: red;
+}
+
+/* Error message */
+
+small {
+    display: none;
+    color: red;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+input[placeholder]:focus:invalid + small,
+input[placeholder]:not(:placeholder-shown):invalid + small {
+    display: block;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 15px;
+}
+
+button {
+    padding: 9px 18px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    background-color: #b34b3d;
+    color: white;
+}
+
+button[type="reset"] {
+    background-color: #ddddcf;
+    color: #333;
+}
